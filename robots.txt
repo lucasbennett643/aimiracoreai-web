@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aimiracoreai.com/sitemap.xml
